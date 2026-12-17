@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Explore India: Interactive State Map</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<main class="app">
+<section class="stage"><svg id="m" viewBox="0 0 705 788" role="img" aria-label="Map of India"></svg><div class="tip" id="tip"></div></section>
+<aside class="side">
+<h1>Explore India</h1><p class="sub">Hover to identify a region. Click it to see who governs and who leads the opposition.</p>
+<div class="card" aria-live="polite"><b id="nm">Pick a region</b><span id="ty">28 states and 8 union territories</span></div>
+<div class="det" id="det"></div>
+<input id="q" type="search" placeholder="Search states and territories" aria-label="Search">
+<ul id="l"></ul>
+</aside></main>
+<script src="data.js"></script>
+<script src="app.js"></script></body></html>
